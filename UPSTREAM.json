@@ -1,0 +1,30 @@
+{
+  "repository": "https://github.com/vllm-project/vllm",
+  "revision": "0d6f92ae7c83f1d338d1b6a742ebcd79ab0fc2bb",
+  "retrieved_date": "2026-10-29",
+  "license": "Apache-2.0",
+  "adaptations": [
+    "Only imports redirected to standalone local ReqContext and policy base",
+    "typing_extensions.override replaced with Python 3.12 typing.override"
+  ],
+  "files": [
+    {
+      "path": "src/kv_cache_lab/reference/base.py",
+      "upstream_path": "vllm/v1/kv_offload/cpu/policies/base.py",
+      "upstream_sha256": "639e8497001bf054997eda96a0f9b010d87f154ac43de093a82ebc65fafb3c42",
+      "adapted_sha256": "926962152f6ea0853c04a6c04772d9b137c845eb1570581303b496d178fa8d0c"
+    },
+    {
+      "path": "src/kv_cache_lab/reference/lru.py",
+      "upstream_path": "vllm/v1/kv_offload/cpu/policies/lru.py",
+      "upstream_sha256": "dcb17f69dcde0ae7149ee16b479646ebea09b46f1ec9b7bd4d967e367c5fbc8f",
+      "adapted_sha256": "8f3b40220a08ed5e5eb2655bdf903fb878596be9c41a6072cee66cae79da5296"
+    },
+    {
+      "path": "src/kv_cache_lab/reference/arc.py",
+      "upstream_path": "vllm/v1/kv_offload/cpu/policies/arc.py",
+      "upstream_sha256": "82896f3ffd58fe585e97bbb9d372b8b419ce7d8372c6c2d615a30653e686425c",
+      "adapted_sha256": "9e8b7a2c5d445a0ec4f68762fb499ac4542ff5e4d077a4c5bec9a97edc99e812"
+    }
+  ]
+}
